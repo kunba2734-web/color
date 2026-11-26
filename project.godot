@@ -13,7 +13,7 @@ config_version=5
 config/name="limit"
 run/main_scene="uid://ryvjus1s02yb"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="uid://ctirj2rk7dcin"
+config/icon="uid://cm7ui5xhruvhu"
 
 [display]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctirj2rk7dcin"
-path="res://.godot/imported/精灵-logo.png-5fac654020745bf2432f310f48f5cbb3.ctex"
+uid="uid://cm7ui5xhruvhu"
+path="res://.godot/imported/icon_256.png-7a39d5a558e24984cf43b7970d57472a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resource/精灵-logo.png"
-dest_files=["res://.godot/imported/精灵-logo.png-5fac654020745bf2432f310f48f5cbb3.ctex"]
+source_file="res://resource/icon_256.png"
+dest_files=["res://.godot/imported/icon_256.png-7a39d5a558e24984cf43b7970d57472a.ctex"]
 
 [params]
 
