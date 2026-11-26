@@ -1,0 +1,52 @@
+[gd_scene format=4 uid="uid://ryvjus1s02yb"]
+
+[ext_resource type="PackedScene" uid="uid://b78uwynv1ende" path="res://character/player.tscn" id="1_l1rk1"]
+[ext_resource type="Texture2D" uid="uid://bac5sr57qs3c4" path="res://resource/精灵-玻璃.png" id="1_vasa2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h7iqs"]
+texture = ExtResource("1_vasa2")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6, -6, -8, 6, -8, 8, -6, 8, 6, 6, 8, -6, 8, -8, 6)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -8, 8, -8, 8, 8, -6, 8, -8, 6, -8, -6)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 8, -6, 8, 6, 6, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6, -6, -8, 6, -8, 8, -6, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6, -6, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 8, -6, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 6, 6, 8, -6, 8, -8, 6, -8, -8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 8, -6, 8, -8, 6, -8, -8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 6, 6, 8, -8, 8, -8, -8)
+
+[sub_resource type="TileSet" id="TileSet_iu7be"]
+physics_layer_0/collision_layer = 2
+physics_layer_0/collision_mask = 4
+sources/0 = SubResource("TileSetAtlasSource_h7iqs")
+
+[node name="Game" type="Node2D" unique_id=408540004]
+
+[node name="CollisionLayer" type="TileMapLayer" parent="." unique_id=1777934446]
+tile_map_data = PackedByteArray("AAD5/wIAAAABAAAAAAD6/wIAAAACAAAAAAD7/wIAAAACAAAAAAD8/wIAAAACAAAAAAD9/wIAAAACAAAAAAD+/wIAAAACAAAAAAD//wIAAAACAAAAAAAAAAIAAAACAAAAAAABAAIAAAACAAAAAAACAAIAAAACAAAAAAADAAIAAAACAAAAAAAEAAIAAAACAAAAAAAFAAIAAAACAAAAAAAGAAIAAAACAAAAAAAHAAIAAAADAAAAAAD2/wUAAAABAAEAAAD2/wYAAAABAAIAAAD2/wcAAAABAAIAAAD3/wUAAAACAAEAAAD4/wUAAAACAAEAAAD5/wUAAAACAAEAAAD6/wUAAAADAAEAAAD6/wYAAAADAAIAAAD6/wcAAAADAAIAAAD6/wgAAAADAAMAAAD2/wgAAAABAAMAAAD3/wgAAAACAAMAAAD4/wgAAAACAAMAAAD5/wgAAAACAAMAAAD3/wYAAAACAAIAAAD3/wcAAAACAAIAAAD4/wYAAAACAAIAAAD4/wcAAAACAAIAAAD5/wYAAAACAAIAAAD5/wcAAAACAAIAAAADAP3/AAAAAAEAAAADAP7/AAAAAAIAAAADAP//AAAAAAMAAAD7//3/AAAAAAAAAAD9/wAAAAAAAAAAAAAJAAEAAAAAAAAAAAD//wcAAAABAAAAAAAAAAcAAAACAAAAAAABAAcAAAACAAAAAAACAAcAAAACAAAAAAADAAcAAAACAAAAAAAEAAcAAAACAAAAAAAFAAcAAAACAAAAAAAGAAcAAAACAAAAAAAHAAcAAAACAAAAAAAIAAcAAAACAAAAAAAJAAcAAAACAAAAAAAKAAcAAAACAAAAAAALAAcAAAADAAAAAAA=")
+tile_set = SubResource("TileSet_iu7be")
+
+[node name="Player" parent="." unique_id=1249480680 instance=ExtResource("1_l1rk1")]
